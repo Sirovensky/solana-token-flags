@@ -1,16 +1,19 @@
-# Changes 2026-12-05 → 2026-12-06
+# Changes 2026-12-06 → 2026-12-07
 
-**4 newly flagged**, 2 dropped out of the scanned set.
+**6 newly flagged**, 3 dropped out of the scanned set.
 
 ## Newly flagged
 
-- MSFTx `XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX` — permanent delegate, pausable
-- POLYMARKET `Pre8AREmFPtoJFT8mQSXQLh56cwJmM7CFDRuoGBZiUP` — tax 1.00%, permanent delegate, pausable
-- RBLX `RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE` — permanent delegate, pausable
-- METAx `Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu` — permanent delegate, pausable
+- AMC `AMC1qwR9KhiyrQBRPrxnfo4JfMeMZqEBvt5tgTytNNoc` — permanent delegate, pausable
+- META `METAaH6MMZZgy2CTEJq3QdNi7AFVTV3NxHFBfFgLEDd` — permanent delegate, pausable
+- SAT `6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H` — tax 1.00%
+- SNDK `SNDKbwMUQvZhnLnxLduradgLHG5KrPuKwpnrkkGRhfH` — permanent delegate, pausable
+- COINx `Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu` — permanent delegate, pausable
+- AAPLx `XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp` — permanent delegate, pausable
 
 ## Dropped
 
-- COINx `Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu` — permanent delegate, pausable
-- BRK.Bx `Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x` — permanent delegate, pausable
+-  `QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M` — tax 0.50%
+- POLYMARKET `Pre8AREmFPtoJFT8mQSXQLh56cwJmM7CFDRuoGBZiUP` — tax 1.00%, permanent delegate, pausable
+- RBLX `RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE` — permanent delegate, pausable
 
