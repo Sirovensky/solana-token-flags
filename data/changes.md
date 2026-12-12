@@ -1,20 +1,19 @@
-# Changes 2026-12-10 → 2026-12-11
+# Changes 2026-12-11 → 2026-12-12
 
-**2 newly flagged**, 8 dropped out of the scanned set.
+**4 newly flagged**, 5 dropped out of the scanned set.
 
 ## Newly flagged
 
-- ASI `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE` — tax 1.00%
-- AMD `AMD8XwJXgQ9WV45Wyj9yFLejxzf2J6VM1PJY8bJEjeES` — permanent delegate, pausable
+- RBLX `RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE` — permanent delegate, pausable
+- OUSD `ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB` — permanent delegate, pausable
+- NFLX `NFLX7qV57zuVxCoHy3s1jiGZyALraLNwttbxdvmYJLJ` — permanent delegate, pausable
+- MSTR `MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz` — permanent delegate, pausable
 
 ## Dropped
 
-- BXBL `BXBLRssB9cU9QxHZL9dGZXzXzXergzbpky3pLkb6wK9i` — permanent delegate, pausable
-- RBLX `RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE` — permanent delegate, pausable
-- MSFTx `XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX` — permanent delegate, pausable
-- HOODx `XsvNBAYkrDRNhA7wPHQfX3ZUXZyZLdnCQDfHZ56bzpg` — permanent delegate, pausable
-- SQQQ `SQQQAa3gUxgnqcEsdjPA4RQNQBgB97TnG2hJhk2WaGE` — permanent delegate, pausable
-- MCDx `XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2` — permanent delegate, pausable
-- COINx `Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu` — permanent delegate, pausable
-- NBIS `NBiSF3UaVUFtRzHwAfxyHsBCAZWGEKnMpewAE4oh7BG` — permanent delegate, pausable
+- META `METAaH6MMZZgy2CTEJq3QdNi7AFVTV3NxHFBfFgLEDd` — permanent delegate, pausable
+- GMEx `Xsf9mBktVB9BSU5kf4nHxPq5hCBJ2j2ui3ecFGxPRGc` — permanent delegate, pausable
+- SC `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU` — tax 1.00%
+- ASI `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE` — tax 1.00%
+- AAPLx `XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp` — permanent delegate, pausable
 
