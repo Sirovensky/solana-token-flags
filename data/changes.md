@@ -1,15 +1,16 @@
-# Changes 2026-12-26 → 2026-12-27
+# Changes 2026-12-27 → 2026-12-28
 
-**1 newly flagged**, 4 dropped out of the scanned set.
+**6 newly flagged**, 0 dropped out of the scanned set.
 
 ## Newly flagged
 
-- MSFTx `XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX` — permanent delegate, pausable
+- QQQx `Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ` — permanent delegate, pausable
+- EUROP `euro5sNHrZC2wu2RoLvy6xxoVMc3Qnd1vjxoWf4MftA` — permanent delegate, pausable
+- BOT `BoTx8y9ynfdxf5ZjWtCoBVkff52qKA82ysaLU8ZM6d8T` — permanent delegate, pausable
+- AMZNx `Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg` — permanent delegate, pausable
+- MSTR `MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz` — permanent delegate, pausable
+- RBLX `RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE` — permanent delegate, pausable
 
 ## Dropped
 
-- sUSDai `sUSDai6Y3GxysDEtA9BVcEFTaog6UZpYUVxJiMhAKYE` — permanent delegate, pausable
-- RBLX `RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE` — permanent delegate, pausable
-- USO `USNv3NkKA27Dh4nsHJDPhW4VoEcTQmjoZyJt2dqdwFu` — permanent delegate, pausable
-- ANDURIL `PresTj4Yc2bAR197Er7wz4UUKSfqt6FryBEdAriBoQB` — tax 1.00%, permanent delegate, pausable
 
