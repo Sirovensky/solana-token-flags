@@ -1,15 +1,18 @@
-# Changes 2026-12-31 → 2027-01-01
+# Changes 2027-01-01 → 2027-01-02
 
-**2 newly flagged**, 3 dropped out of the scanned set.
+**2 newly flagged**, 6 dropped out of the scanned set.
 
 ## Newly flagged
 
-- CATOSHI `HrZh7koZFedTSHng4bVmhULwejpmVdSKUYxaf2N5im1b` — tax 3.00%
-- NBIS `NBiSF3UaVUFtRzHwAfxyHsBCAZWGEKnMpewAE4oh7BG` — permanent delegate, pausable
+- OUSD `ousd2mJsPEckLHcSCDxyKD7NDGARZcfLbDZkKiatYHB` — permanent delegate, pausable
+- USO `USNv3NkKA27Dh4nsHJDPhW4VoEcTQmjoZyJt2dqdwFu` — permanent delegate, pausable
 
 ## Dropped
 
-- COINx `Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu` — permanent delegate, pausable
-- METAx `Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu` — permanent delegate, pausable
-- COPX `CzLTZppPdZtTjyq3WGpHLstoc3GLhu7zH5Zg6xUa6Gv5` — permanent delegate, pausable
+- MSTR `MSTRdWXMeZxdE8osAQy3fA4rvTY5rgummDSMEx6U7Nz` — permanent delegate, pausable
+- sUSDai `sUSDai6Y3GxysDEtA9BVcEFTaog6UZpYUVxJiMhAKYE` — permanent delegate, pausable
+- CATOSHI `HrZh7koZFedTSHng4bVmhULwejpmVdSKUYxaf2N5im1b` — tax 3.00%
+- GPRO `GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH` — permanent delegate, pausable
+- MSFTx `XspzcW1PRtgf6Wj92HCiZdjzKCyFekVD8P5Ueh3dRMX` — permanent delegate, pausable
+- NBIS `NBiSF3UaVUFtRzHwAfxyHsBCAZWGEKnMpewAE4oh7BG` — permanent delegate, pausable
 
